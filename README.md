@@ -65,7 +65,7 @@ online-voting-system/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/oviya-lakshmi/online-voting-system.git
+git clone https://github.com/Satheessk/online-voting-system.git
 ```
 
 ### 2. Navigate to Project Folder
