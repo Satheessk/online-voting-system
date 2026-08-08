@@ -130,7 +130,7 @@ OnlineVotingApplication.java
 
 ## Author
 
-### Oviya Lakshmi
+### Satheeskumar G
 
 GitHub:  
 https://github.com/oviya-lakshmi
