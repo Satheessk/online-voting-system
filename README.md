@@ -133,7 +133,7 @@ OnlineVotingApplication.java
 ### Satheeskumar G
 
 GitHub:  
-https://github.com/oviya-lakshmi
+https://github.com/Satheessk
 
 ---
 
